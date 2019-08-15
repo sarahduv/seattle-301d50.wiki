@@ -35,11 +35,11 @@ Regex is a sequence of characters that define a search pattern. These patterns a
 
 ### Quantifiers Continued
 * ?	The question mark indicates zero or one occurrences of the preceding element. For example, colou?r matches both 
-*         "color" and "colour".
+"color" and "colour".
 * *	The asterisk indicates zero or more occurrences of the preceding element. For example, ab*c matches "ac", "abc", 
-*         "abbc", "abbbc", and so on.
+"abbc", "abbbc", and so on.
 * +	The plus sign indicates one or more occurrences of the preceding element. For example, ab+c matches "abc", "abbc", 
-*         "abbbc", and so on, but not "ac".
+"abbbc", and so on, but not "ac".
 
 * {n}[17]	        The preceding item is matched exactly n times.
 * {min,}[17]	The preceding item is matched min or more times.
