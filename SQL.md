@@ -5,14 +5,14 @@ SQL is a domain-specific language used in programming and designed for managing 
 
 
 ### Operators:
-* = Equal
-* <> Not euqal
-* > Greater than
-* < Less than
-* >= Greater than or equal
-* <= Less than or equal
-* BETWEEN Between and inclusive range
-* LIKE Search for a pattern. A % sign can be used to define wildcards (missing letters in the pattern) both before and after the pattern.
+= Equal
+<> Not euqal
+> Greater than
+< Less than
+>= Greater than or equal
+<= Less than or equal
+BETWEEN Between and inclusive range
+LIKE Search for a pattern. A % sign can be used to define wildcards (missing letters in the pattern) both before and after the pattern.
 
 ### Data Types:
 * Integers (interger(size), int(size), smallint(size), tinyint(size))
