@@ -11,11 +11,11 @@ You can access tables that share information by using a primary key that identif
 ### INNER JOIN
 This is a rpocess that matches rows from the first table and the second table, when they are both using the same key. Example below:
 
-SELECT column, another_table_column, ...
-FROM mytable
-INNER JOIN another_table
-    ON mytable.id = another_table.id
-WHERE condition(s)
-ORDER BY column, … ASC/DESC
-LIMIT num_limit OFFSET num_offset;
+`SELECT column, another_table_column, ...`
+`FROM mytable`
+`INNER JOIN another_table`
+    `ON mytable.id = another_table.id`
+`WHERE condition(s)`
+`ORDER BY column, … ASC/DESC`
+`LIMIT num_limit OFFSET num_offset;`
 
