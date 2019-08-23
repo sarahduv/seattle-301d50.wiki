@@ -6,17 +6,17 @@ Example:
 
 // Call stack example
 
-function first () {
-    console.log("running first");
-    second();
-    console.log("finished");
-}
+`function first () {`
+    `console.log("running first");`
+    `second();`
+    `console.log("finished");`
+`}`
 
-function second() {
-    console.log("running second");
-}
+`function second() {`
+    `console.log("running second");`
+`}`
 
-first();
+`first();`
 
 The above code will run in the following ordeR:
 1. in main call stack / not in function
